@@ -17,13 +17,13 @@
 
 | 角色 | 工作 | 專案位置 | 書面章節 | 姓名 |
 | --- | --- | --- | --- | --- |
-| P1 | 資料集與資料切分、**前半段口頭報告** | [data](data/) | §3、§6.1 | 待認領 |
-| P2 | EDA 與特徵工程 | [EDA](EDA/) | §4、§5.1 | 待認領 |
-| P3 | 主要模型與消融實驗 | [model/main](model/main/) | §5.2、§7.2 | 待認領 |
-| P4 | 基準方法與實驗評估 | [model/baselines](model/baselines/) | §6.2、§7.1 | 待認領 |
-| P5 | 模型解釋與結果分析 | [analysis](analysis/) | §8.1、§8.2、§7.2 的分群與成本分析 | 待認領 |
-| I1 | 成果、書面與簡報整合，代表全組繳交 | [results](results/) · [report](report/) · [slides](slides/) | 組員貢獻、AI 使用聲明、全文排版 | 待認領 |
-| W1 | 研究動機與論文撰寫、**後半段口頭報告** | [report](report/) · [slides](slides/) | 摘要、§1、§2、§9、參考文獻 | 待認領 |
+| P1 | 資料集與資料切分、**前半段口頭報告** | [data](data/) | §3、§6.1 | 張翊鞍 |
+| P2 | EDA 與特徵工程 | [EDA](EDA/) | §4、§5.1 | 李宗穎 |
+| P3 | 主要模型與消融實驗 | [model/main](model/main/) | §5.2、§7.2 | 劉嘉豪 |
+| P4 | 基準方法與實驗評估 | [model/baselines](model/baselines/) | §6.2、§7.1 | 范瀞予 |
+| P5 | 模型解釋與結果分析 | [analysis](analysis/) | §8.1、§8.2、§7.2 的分群與成本分析 | 陳柏淮 |
+| I1 | 成果、書面與簡報整合，代表全組繳交 | [results](results/) · [report](report/) · [slides](slides/) | 組員貢獻、AI 使用聲明、全文排版 | 陳家祥 |
+| W1 | 研究動機與論文撰寫、**後半段口頭報告** | [report](report/) · [slides](slides/) | 摘要、§1、§2、§9、參考文獻 | 周懷聖 |
 
 ## 專案目錄
 
