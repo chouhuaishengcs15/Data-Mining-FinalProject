@@ -1,6 +1,6 @@
 # Data-Mining-FinalProject
 
-**NYCU 資料探勘｜2026 期末專題｜第 3 組**
+**｜期末專題｜第 3 組**
 
 ## 研究主題
 
