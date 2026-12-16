@@ -45,9 +45,9 @@ slides/       簡報素材、講稿與上台分工
 
 | 文件 | 連結 |
 | --- | --- |
-| 書面共筆（Google 文件） | 待補 |
-| 論文排版（Overleaf） | 待補 |
-| 共用簡報（Google 簡報） | 待補 |
+| 書面報告（Google 文件） | https://docs.google.com/document/d/1-bHJrYxSEe6LpX63vx8N7K5BpqRDe9hv_b4VsuJmGoQ/edit?usp=sharing |
+| 書面報告（Overleaf） | 待補 |
+| 簡報（Google 簡報） | https://docs.google.com/presentation/d/1w-gt8Y64i68FSIoIQLuyycCPcUkt0e9Q5Pk7pqfQ9Yw/edit?usp=sharing |
 
 **每個人記得整理自己做的工作、用了哪些 AI 工具，以及要完成各自負責的簡報跟書面報告的部分。**
 
