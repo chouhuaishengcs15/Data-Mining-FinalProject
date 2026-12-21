@@ -1,0 +1,13 @@
+﻿group,hypothesis,n_features,seconds,extra_data,max_missing_rate_dev,max_missing_rate_fold1_train,features
+G1,H1,8,0.08624403699923278,"none (same station, already in Set A)",0.037093157161040065,0.035452322738386305,"pm25_lag_1h, pm25_lag_6h, pm25_lag_24h, pm25_lag_48h, pm25_mean_6h, pm25_mean_24h, pm25_mean_72h, pm25_max_24h"
+G2,H2,4,0.04786209899975802,"none (same station, already in Set A)",0.04636644645130008,0.04572127139364303,"pm25_diff_6h, pm25_diff_24h, pm25_std_24h, pm25_anomaly_72h"
+G3,H3,5,0.06462714799999958,"none (same station, already in Set A)",0.009576337959876356,0.01491442542787286,"wind_speed_mean_24h, rainfall_sum_24h, rh_mean_24h, temperature_diff_24h, calm_wind_ratio_24h"
+G4,H4,2,0.022346985000694986,"none (same station, already in Set A)",0.002969876962240136,0.0026894865525672372,"wind_direction_sin, wind_direction_cos"
+G5,H5,5,1.7402544440001293,neighbour stations' hourly feed + static coordinates,0.010788532638341718,0.011246943765281174,"nearest3_pm25_mean, nearest3_pm25_max, nearest3_pm25_mean_24h, spatial_idw_pm25, neighbor_local_pm25_diff"
+G6,H6,7,0.15115239300030225,"none (same station, already in Set A)",0.027213770531547367,0.028117359413202935,"pm25_daytime_max, pm25_daytime_mean, pm25_exceed_hours_24h, pm25_exceed_ratio_72h, pm25_peak_margin, pm25_peak_to_mean, pm25_daytime_exceeded"
+G7,H7,6,0.07392054699994333,"none (same station, already in Set A)",0.01884962725013637,0.02176039119804401,"pm25_pm10_ratio, pm10_mean_24h, co_mean_24h, no2_mean_24h, o3_mean_24h, pm25_x_rh"
+G1x,H1,3,0.029060793000098784,"none (same station, already in Set A)",0.008303533547487727,0.027139364303178485,"pm25_lag_12h, pm25_mean_168h, pm25_ewm_24h"
+G2x,H2,2,0.2854738340001859,"none (same station, already in Set A)",0.01824352991090369,0.01784841075794621,"pm25_slope_6h, pm25_slope_12h"
+G4x,H4,2,0.027258125000116706,"none (same station, already in Set A)",0.0030910964300866718,0.0026894865525672372,"wind_from_east, wind_from_north"
+G5w,H5,2,0.45380530999955226,neighbour stations' hourly feed + static coordinates,0.07848960543063216,0.0784841075794621,"wind_aware_upwind_pm25, upwind_local_pm25_diff"
+G5s,H5,2,0.005722396000237495,static coordinates only (one-off lookup),0.0,0.0,"station_latitude, station_longitude"

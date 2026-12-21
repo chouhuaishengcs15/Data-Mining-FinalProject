@@ -9,7 +9,7 @@
 | 來源 | 內容 | 檔案 |
 | --- | --- | --- |
 | [P1](../data/) | 資料摘要與切分統計 | 待補 |
-| [P2](../EDA/) | 探索圖表、特徵關聯、各折特徵清單 | 待補 |
+| [P2](../EDA/) | 探索圖表、特徵關聯、各折特徵清單（EDA 只用 Fold 1 訓練部分；消融為三折交叉驗證的 Proxy Model 結果） | [圖表](EDA/figures/) · [結果表](EDA/tables/) · [各折 Set B 排名](EDA/tables/set_b_topk_ranking.csv) · [特徵群組消融](EDA/tables/feature_group_screening.csv) |
 | [P3](../model/main/) | 方法流程圖、主要模型調參與 A／B／C 消融結果 | 待補 |
 | [P3](../model/main/) | 主要模型逐筆預測 | 待補 |
 | [P4](../model/baselines/) | 基準方法逐筆預測、主結果比較表與統計檢定 | 待補 |

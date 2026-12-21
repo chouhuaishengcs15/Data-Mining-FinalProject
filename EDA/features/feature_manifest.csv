@@ -1,0 +1,62 @@
+﻿feature,group,hypothesis,unit,window,min_valid,definition,source_and_cost,in_set_a,in_set_c,set_c_version,missing_rate,in_set_b_fold1,in_set_b_fold2,in_set_b_fold3
+pm25,A (raw),,ug/m3,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.01012,True,True,True
+pm10,A (raw),,ug/m3,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.01018,True,True,True
+o3,A (raw),,ppb,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.01988,True,True,True
+no2,A (raw),,ppb,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.02364,False,False,False
+so2,A (raw),,ppb,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.02649,False,True,True
+co,A (raw),,ppm,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.01346,False,False,False
+wind_speed,A (raw),,m/s,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.00309,False,False,False
+wind_direction,A (raw),,deg,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.00297,True,True,True
+temperature,A (raw),,deg C,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.00364,False,False,True
+rh,A (raw),,%,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.00958,True,False,False
+rainfall,A (raw),,mm,1 value,1,hourly observation at the 16:00 cutoff,same-station hourly feed (already required by Set A),True,True,v1,0.00782,False,False,False
+month,A (raw),,1-12,1 value,1,calendar field of the target day,"calendar, no cost",True,True,v1,0.0,True,True,False
+weekday,A (raw),,0-6,1 value,1,calendar field of the target day,"calendar, no cost",True,True,v1,0.0,False,False,False
+pm25_lag_1h,G1,H1,ug/m3,1 value,1,PM2.5 one hour before the cutoff (15:00),same-station hourly feed (already required by Set A),False,True,v1,0.01818,False,False,False
+pm25_lag_6h,G1,H1,ug/m3,1 value,1,PM2.5 six hours before the cutoff (10:00),same-station hourly feed (already required by Set A),False,True,v1,0.03709,False,False,False
+pm25_lag_24h,G1,H1,ug/m3,1 value,1,PM2.5 at 16:00 on the previous day,same-station hourly feed (already required by Set A),False,True,v1,0.01236,False,False,False
+pm25_lag_48h,G1,H1,ug/m3,1 value,1,PM2.5 at 16:00 two days earlier,same-station hourly feed (already required by Set A),False,True,v1,0.014,False,False,False
+pm25_mean_6h,G1,H1,ug/m3,6 h,5,"mean PM2.5 over (t-6h, t]",same-station hourly feed (already required by Set A),False,True,v1,0.01824,False,False,False
+pm25_mean_24h,G1,H1,ug/m3,24 h,18,"mean PM2.5 over (t-24h, t]",same-station hourly feed (already required by Set A),False,True,v1,0.00364,False,False,False
+pm25_mean_72h,G1,H1,ug/m3,72 h,54,"mean PM2.5 over (t-72h, t]",same-station hourly feed (already required by Set A),False,True,v1,0.00473,False,False,False
+pm25_max_24h,G1,H1,ug/m3,24 h,18,"maximum PM2.5 over (t-24h, t]",same-station hourly feed (already required by Set A),False,True,v1,0.00364,False,False,False
+pm25_diff_6h,G2,H2,ug/m3,2 values,2,PM2.5(t) - PM2.5(t-6h),same-station hourly feed (already required by Set A),False,False,v1,0.04637,False,False,False
+pm25_diff_24h,G2,H2,ug/m3,2 values,2,PM2.5(t) - PM2.5(t-24h),same-station hourly feed (already required by Set A),False,False,v1,0.02224,False,False,False
+pm25_std_24h,G2,H2,ug/m3,24 h,18,"sample standard deviation of PM2.5 over (t-24h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.00364,False,False,False
+pm25_anomaly_72h,G2,H2,ug/m3,72 h,54,"PM2.5(t) - mean PM2.5 over (t-72h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.01461,False,False,False
+wind_speed_mean_24h,G3,H3,m/s,24 h,18,"mean wind speed over (t-24h, t]",same-station hourly feed (already required by Set A),False,True,v1,0.00297,False,False,False
+rainfall_sum_24h,G3,H3,mm,24 h,18,"rainfall summed over the valid hours of (t-24h, t]",same-station hourly feed (already required by Set A),False,True,v1,0.002,False,False,False
+rh_mean_24h,G3,H3,%,24 h,18,"mean relative humidity over (t-24h, t]",same-station hourly feed (already required by Set A),False,True,v1,0.00958,False,False,False
+temperature_diff_24h,G3,H3,deg C,2 values,2,temperature(t) - temperature(t-24h),same-station hourly feed (already required by Set A),False,True,v1,0.00764,False,False,False
+calm_wind_ratio_24h,G3,H3,0-1,24 h,18,"hours with wind speed < 1 m/s divided by valid hours in (t-24h, t]",same-station hourly feed (already required by Set A),False,True,v1,0.00297,False,False,False
+wind_direction_sin,G4,H4,-1..1,1 value,1,sin of the wind direction at the cutoff,same-station hourly feed (already required by Set A),False,False,v1,0.00297,False,False,False
+wind_direction_cos,G4,H4,-1..1,1 value,1,cos of the wind direction at the cutoff,same-station hourly feed (already required by Set A),False,False,v1,0.00297,False,False,False
+nearest3_pm25_mean,G5,H5,ug/m3,3 stations,2,mean PM2.5 at t of the 3 nearest project stations,other stations of the same MOENV network at the same hour + static coordinates,False,False,v1,0.00085,False,False,False
+nearest3_pm25_max,G5,H5,ug/m3,3 stations,2,maximum PM2.5 at t of the 3 nearest project stations,other stations of the same MOENV network at the same hour + static coordinates,False,False,v1,0.00085,False,False,False
+nearest3_pm25_mean_24h,G5,H5,ug/m3,3 stations x 24 h,2 x 18,mean of the 3 nearest stations' 24 h mean PM2.5,other stations of the same MOENV network at the same hour + static coordinates,False,False,v1,0.00139,False,False,False
+spatial_idw_pm25,G5,H5,ug/m3,19 stations,50% of weight,inverse-distance-squared weighted PM2.5 at t over the other 19 stations,other stations of the same MOENV network at the same hour + static coordinates,False,False,v1,0.00145,False,False,False
+neighbor_local_pm25_diff,G5,H5,ug/m3,3 stations,2,nearest3_pm25_mean - local PM2.5 at t,other stations of the same MOENV network at the same hour + static coordinates,False,False,v1,0.01079,False,False,False
+pm25_daytime_max,G6,H6,ug/m3,9 h,8,"maximum PM2.5 on the prediction day, 08:00-16:00",same-station hourly feed (already required by Set A),False,False,v1,0.02564,False,False,False
+pm25_daytime_mean,G6,H6,ug/m3,9 h,8,"mean PM2.5 on the prediction day, 08:00-16:00",same-station hourly feed (already required by Set A),False,False,v1,0.02564,False,False,False
+pm25_exceed_hours_24h,G6,H6,hours,24 h,18,"number of valid hours with PM2.5 >= 30.5 in (t-24h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.00364,False,False,False
+pm25_exceed_ratio_72h,G6,H6,0-1,72 h,54,"hours with PM2.5 >= 30.5 divided by valid hours in (t-72h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.00473,False,False,False
+pm25_peak_margin,G6,H6,ug/m3,9 h,8,pm25_daytime_max - 30.5 (exact linear copy; excluded from model inputs),same-station hourly feed (already required by Set A),False,False,v1,0.02564,False,False,False
+pm25_peak_to_mean,G6,H6,ratio,9 h + 24 h,8 and 18,pm25_daytime_max / pm25_mean_24h (NaN when the mean is 0),same-station hourly feed (already required by Set A),False,False,v1,0.02721,False,False,False
+pm25_daytime_exceeded,G6,H6,0/1,9 h,8,"1 if pm25_daytime_max >= 30.5, i.e. today's value of the label (persistence)",same-station hourly feed (already required by Set A),False,False,v1,0.02564,False,False,False
+pm25_pm10_ratio,G7,H7,ratio,1 value,1,PM2.5 / PM10 at t; NaN when PM10 <= 0; capped at 2,same-station hourly feed (already required by Set A),False,False,v1,0.01552,False,False,False
+pm10_mean_24h,G7,H7,ug/m3,24 h,18,"mean PM10 over (t-24h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.00479,False,False,False
+co_mean_24h,G7,H7,ppm,24 h,18,"mean CO over (t-24h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.00339,False,False,False
+no2_mean_24h,G7,H7,ppb,24 h,18,"mean NO2 over (t-24h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.01079,False,False,False
+o3_mean_24h,G7,H7,ppb,24 h,18,"mean O3 over (t-24h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.00879,False,False,False
+pm25_x_rh,G7,H7,ug/m3,1 value,1,PM2.5 x relative humidity / 100 at t,same-station hourly feed (already required by Set A),False,False,v1,0.01885,False,False,False
+pm25_lag_12h,G1x,H1,ug/m3,1 value,1,PM2.5 twelve hours before the cutoff (04:00),same-station hourly feed (already required by Set A),False,False,v1,0.00218,False,False,False
+pm25_mean_168h,G1x,H1,ug/m3,168 h,126,"mean PM2.5 over (t-168h, t]",same-station hourly feed (already required by Set A),False,False,v1,0.0083,False,False,False
+pm25_ewm_24h,G1x,H1,ug/m3,all past,18,"exponentially weighted mean of PM2.5 up to t, half-life 12 h",same-station hourly feed (already required by Set A),False,False,v1,0.00115,False,False,False
+pm25_slope_6h,G2x,H2,ug/m3 per h,6 h,5,least-squares slope of PM2.5 over the last 6 hours,same-station hourly feed (already required by Set A),False,False,v1,0.01824,False,False,False
+pm25_slope_12h,G2x,H2,ug/m3 per h,12 h,9,least-squares slope of PM2.5 over the last 12 hours,same-station hourly feed (already required by Set A),False,False,v1,0.00436,False,False,False
+wind_from_east,G4x,H4,m/s,1 value,1,wind speed x sin(direction): positive when blowing from the east,same-station hourly feed (already required by Set A),False,False,v1,0.00309,False,False,False
+wind_from_north,G4x,H4,m/s,1 value,1,wind speed x cos(direction): positive when blowing from the north,same-station hourly feed (already required by Set A),False,False,v1,0.00309,False,False,False
+wind_aware_upwind_pm25,G5w,H5,ug/m3,19 stations,weight > 0,"PM2.5 at t of the other stations, weighted by max(0, cos(bearing - wind direction)) / distance",other stations of the same MOENV network at the same hour + static coordinates,False,True,v1,0.07061,False,False,False
+upwind_local_pm25_diff,G5w,H5,ug/m3,19 stations,weight > 0,wind_aware_upwind_pm25 - local PM2.5 at t,other stations of the same MOENV network at the same hour + static coordinates,False,True,v1,0.07849,False,False,False
+station_latitude,G5s,H5,deg N,static,-,"latitude of the station (static, MOENV AQX_P_07 snapshot)","static station metadata, one-off lookup, no real-time data",False,True,v1,0.0,False,False,False
+station_longitude,G5s,H5,deg E,static,-,"longitude of the station (static, MOENV AQX_P_07 snapshot)","static station metadata, one-off lookup, no real-time data",False,True,v1,0.0,False,False,False

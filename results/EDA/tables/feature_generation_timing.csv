@@ -1,0 +1,6 @@
+﻿scope,median_seconds_of_3_runs
+"read the hourly CSV (2021-2024, 701,280 rows)",1.9972360309993746
+pivot the hourly rows to the time x station grid,0.3499193119996562
+"all 12 groups, 48 features (pivot included)",3.577367573999254
+"Set C groups only ('G1', 'G3', 'G5s', 'G5w'), 17 features (pivot included)",0.9003788770005485
+end to end for Set C: read + pivot + features,2.897614907999923

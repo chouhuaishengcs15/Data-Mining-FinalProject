@@ -1,0 +1,9 @@
+﻿feature_a,feature_b,spearman
+pm25_daytime_max,pm25_peak_margin,1.0
+pm25_mean_24h,pm25_ewm_24h,0.9799487638588215
+pm25_mean_6h,pm25_daytime_mean,0.9622949065525619
+pm25_mean_72h,pm25_exceed_ratio_72h,0.9607134192532536
+nearest3_pm25_mean,nearest3_pm25_max,0.9596793904031727
+nearest3_pm25_mean,spatial_idw_pm25,0.9595366857745267
+pm25_daytime_max,pm25_daytime_mean,0.950525432677238
+pm25_daytime_mean,pm25_peak_margin,0.950525432677238
