@@ -1,0 +1,13 @@
+{
+  "set_b_features_final": [
+    "pm25",
+    "pm10",
+    "o3",
+    "so2",
+    "wind_direction",
+    "month"
+  ],
+  "n_train": 16480,
+  "n_test": 4108,
+  "test_positive_rate": 0.31791626095423564
+}
