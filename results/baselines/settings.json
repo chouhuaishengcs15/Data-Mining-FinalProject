@@ -1,0 +1,23 @@
+{
+  "rf_fixed": {
+    "n_estimators": 200,
+    "max_features": "sqrt",
+    "random_state": 20261221,
+    "n_jobs": 4
+  },
+  "rf_selected": {
+    "max_depth": null,
+    "min_samples_leaf": 20
+  },
+  "strongest_baseline_by_cv_ap": "Random forest (Set A)",
+  "target_recall": 0.8,
+  "thresholds": {
+    "Persistence": 0.0,
+    "PM2.5 logistic": 0.3726534450135593,
+    "Random forest (Set A)": 0.41664153766247786,
+    "HGB (Set C)": 0.3915922453971517
+  },
+  "bootstrap_block_days": 7,
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 20261221
+}

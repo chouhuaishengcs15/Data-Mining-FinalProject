@@ -1,0 +1,2 @@
+﻿main,baseline,delta_ap,ci_low,ci_high,block_days,replicates
+HGB (Set C),Random forest (Set A),0.023416701821877828,-0.009784023225549651,0.053973810974586804,7,1000
