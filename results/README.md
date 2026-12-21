@@ -12,7 +12,7 @@
 | [P2](../EDA/) | 探索圖表、特徵關聯、各折特徵清單（EDA 只用 Fold 1 訓練部分；消融為三折交叉驗證的 Proxy Model 結果） | [圖表](EDA/figures/) · [結果表](EDA/tables/) · [各折 Set B 排名](EDA/tables/set_b_topk_ranking.csv) · [特徵群組消融](EDA/tables/feature_group_screening.csv) |
 | [P3](../model/main/) | 方法流程圖、主要模型調參與 A／B／C 消融結果（CV 2022–2024；正式測試 2025） | [圖表](main/figures/) · [結果表](main/tables/) · [選定設定](main/selected_params.json) · [門檻](main/thresholds.json) |
 | [P3](../model/main/) | 主要模型逐筆預測 | [CV out-of-fold](main/predictions/cv_oof_predictions.csv) · [2025 測試](main/predictions/test_predictions_2025.csv) |
-| [P4](../model/baselines/) | 基準方法逐筆預測、主結果比較表與統計檢定 | 待補 |
+| [P4](../model/baselines/) | 資料版本為 P1 2021–2025 站日資料與共用切分（`b536f0a`）。比較持續性規則（今日白天超標狀態）、Logistic Regression（16:00 PM2.5 單欄）、Random Forest（Set A，13 欄）與 HistGradientBoosting（Set C v1，30 欄）。2022–2024 為三折交叉驗證，2025 為封存正式測試。 | [CV 逐筆預測](baselines/predictions/cv_oof_predictions.csv) · [2025 逐筆預測](baselines/predictions/test_predictions_2025.csv) · [完整比較表](baselines/tables/main_comparison.csv) · [比較圖](baselines/figures/P4_01_model_comparison.pdf) · [結果表 PDF](baselines/figures/P4_02_results_table.pdf) · [AP 差值與 95% 信賴區間](baselines/tables/test_ap_delta_bootstrap.csv) · [實驗設定](baselines/settings.json) |
 | [P5](../analysis/) | 特徵效果、分群分析、成本效益與高誤差案例 | 待補 |
 
 ## 主結果表範例
