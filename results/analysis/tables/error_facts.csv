@@ -1,0 +1,17 @@
+﻿quantity,value
+cutoff,0.3915922453971517
+n,4108.0
+n_wrong,1175.0
+error_rate,0.28602726387536515
+near_limit_share_of_rows,0.28407984420642646
+near_limit_error_rate,0.44558697514995715
+far_error_rate,0.2227133628017681
+near_limit_share_of_wrong,0.4425531914893617
+top100_missed_events,78.0
+top100_near_limit,58.0
+top100_distinct_days,41.0
+missed_events,369.0
+false_alarms,806.0
+events_over_by_at_most_5,0.3889739663093415
+events_one_hour_only,0.2565084226646248
+missed_events_one_hour_only,0.35501355013550134

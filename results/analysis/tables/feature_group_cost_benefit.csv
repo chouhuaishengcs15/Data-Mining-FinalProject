@@ -1,0 +1,5 @@
+﻿group,n_features,extra_data,compute_seconds_dev,max_missing_rate,ap_lost_if_removed_and_refit,logo_ci_low,logo_ci_high,ap_lost_if_shuffled_test,interpretability
+G1,8,"none (same station, already in Set A)",0.0862440369992327,0.03709315716104,0.0135536104945771,0.0017285157023043,0.0259386184530875,0.0967707365962717,easy: past PM2.5 levels in ug/m3
+G3,5,"none (same station, already in Set A)",0.0646271479999995,0.0095763379598763,0.0010515119016634,-0.0023601452878764,0.004646735085355,0.0139613358510591,easy: 24 h weather summaries
+G5s,2,static coordinates only (one-off lookup),0.0057223960002374,0.0,0.0087272227973602,0.0032142414254346,0.0142037153278787,0.033643210798338,"easy to read, but a location proxy: cannot be extrapolated to new stations"
+G5w,2,neighbour stations' hourly feed + static coordinates,0.4538053099995522,0.0784896054306321,0.0082911317295511,0.003881798121729,0.0132151284076594,0.0488876459880769,"harder: depends on wind angle, distance and which stations report"

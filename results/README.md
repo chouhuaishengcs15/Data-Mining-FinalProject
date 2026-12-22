@@ -13,7 +13,7 @@
 | [P3](../model/main/) | 方法流程圖、主要模型調參與 A／B／C 消融結果（CV 2022–2024；正式測試 2025） | [圖表](main/figures/) · [結果表](main/tables/) · [選定設定](main/selected_params.json) · [門檻](main/thresholds.json) |
 | [P3](../model/main/) | 主要模型逐筆預測 | [CV out-of-fold](main/predictions/cv_oof_predictions.csv) · [2025 測試](main/predictions/test_predictions_2025.csv) |
 | [P4](../model/baselines/) | 基準方法逐筆預測、主結果比較表與統計檢定 | [CV 逐筆預測](baselines/predictions/cv_oof_predictions.csv) · [2025 逐筆預測](baselines/predictions/test_predictions_2025.csv) · [完整比較表](baselines/tables/main_comparison.csv) · [比較圖](baselines/figures/P4_01_model_comparison.pdf) · [結果表 PDF](baselines/figures/P4_02_results_table.pdf) |
-| [P5](../analysis/) | 特徵效果、分群分析、成本效益與高誤差案例 | 待補 |
+| [P5](../analysis/) | 特徵效果、分群分析、成本效益與高誤差案例（CV 2022–2024；2025 測試） | [圖表](analysis/figures/) · [特徵重要性](analysis/tables/feature_importance.csv) · [分群](analysis/tables/slice_metrics.csv) · [誤報比較](analysis/tables/false_alarms_at_matched_recall.csv) · [高誤差案例](analysis/tables/error_cases.csv) |
 
 ## 主結果表
 
